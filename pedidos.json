@@ -1,0 +1,26 @@
+[
+    {
+        "producto": "CAFE GRANDE",
+        "cantidad": 2,
+        "precio": 35.0,
+        "subtotal": 70.0
+    },
+    {
+        "producto": "HAMBURGUESA MEDIANA",
+        "cantidad": 1,
+        "precio": 70.0,
+        "subtotal": 70.0
+    },
+    {
+        "producto": "CHOCOLATE",
+        "cantidad": 4,
+        "precio": 10.0,
+        "subtotal": 40.0
+    },
+    {
+        "producto": "AGUA GRANDE",
+        "cantidad": 2,
+        "precio": 25.0,
+        "subtotal": 50.0
+    }
+]
